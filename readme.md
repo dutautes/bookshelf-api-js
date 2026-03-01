@@ -47,15 +47,17 @@ npm run lint
 
 🛣️ API Endpoints
 Method	Endpoint	Keterangan
+```bash
 POST	/books	Menambahkan buku baru
 GET	/books	Mendapatkan seluruh buku (mendukung query params)
 GET	/books/{id}	Mendapatkan detail buku berdasarkan ID
 PUT	/books/{id}	Memperbarui data buku berdasarkan ID
 DELETE	/books/{id}	Menghapus buku berdasarkan ID
+```
+
 
 📝 Contoh Request Body (POST/PUT)
-JSON
-
+```json
 {
     "name": "Buku A",
     "year": 2022,
@@ -66,6 +68,6 @@ JSON
     "readPage": 25,
     "reading": false
 }
-
+```
 
 Dibuat dengan ❤️ oleh Duta Suksesi Fathurrahman
