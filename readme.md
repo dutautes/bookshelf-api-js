@@ -25,24 +25,26 @@ API ini memungkinkan pengguna untuk menyimpan, menampilkan, memperbarui, dan men
 ```bash
 git clone [https://github.com/username-kamu/bookshelf-api.git](https://github.com/username-kamu/bookshelf-api.git)
 cd bookshelf-api
-2. Instal Dependensi
-Bash
+```
 
+2. Instal Dependensi
+```bash
 npm install
+```
+
 3. Menjalankan Server
 Untuk mode produksi:
-
-Bash
-
+```bash
 npm run start
+```
 Server akan berjalan di: http://localhost:9000
 
 4. Menjalankan Linting
 Untuk mengecek kerapihan kode:
-
-Bash
-
+```bash
 npm run lint
+```
+
 🛣️ API Endpoints
 Method	Endpoint	Keterangan
 POST	/books	Menambahkan buku baru
@@ -64,4 +66,6 @@ JSON
     "readPage": 25,
     "reading": false
 }
+
+
 Dibuat dengan ❤️ oleh Duta Suksesi Fathurrahman
